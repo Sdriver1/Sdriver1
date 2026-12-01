@@ -21,9 +21,9 @@ module.exports = {
         },
         {
           name: `Languages`,
-          value: `- JavaScript (58.01%)
-                  - HTML       (18.18%)
-                  - TypeScript (8.09%)
+          value: `- JavaScript (58.02%)
+                  - HTML       (18.17%)
+                  - TypeScript (8.08%)
                   - CSS        (7.32%)
                   - Perl       (4.54%)
                   - Java       (2.48%)
@@ -35,10 +35,10 @@ module.exports = {
         },
         {
           name: `GitHub Stats`,
-          value: `- Followers:    0
-                  - Total Repos:  21
-                  - Stars:        34
-                  - Commits:      1137`,
+          value: `- Followers:    28
+                  - Total Repos:  36
+                  - Stars:        35
+                  - Commits:      1138`,
         },
         {
           name: `Bot Development`,
