@@ -22,9 +22,9 @@ module.exports = {
         {
           name: `Languages`,
           value: `- JavaScript (59.21%)
-                  - HTML       (16.58%)
+                  - HTML       (16.59%)
                   - TypeScript (8.76%)
-                  - CSS        (6.90%)
+                  - CSS        (6.89%)
                   - Perl       (4.62%)
                   - Java       (2.52%)
                   - Python     (1.29%)
@@ -38,12 +38,12 @@ module.exports = {
           value: `- Followers:    28
                   - Total Repos:  36
                   - Stars:        35
-                  - Commits:      1160`,
+                  - Commits:      1161`,
         },
         {
           name: `Bot Development`,
           value: `// Bots I have developed
-                  - Pridebot - Your Discord bot to LGBTQ Identities | 20.1k+ servers / 1.4M+ users
+                  - Pridebot - Your Discord bot to LGBTQ Identities | 20.2k+ servers / 1.4M+ users
                   - Pridebot Manager - A utility bot for Pridebot Support Server
                   - PridebotOSM - Fork of Pridebot for [Osmium](https://osmium.chat/)
                   - AdvancedCounter - An advanced counting bot supporting multiple counting modes and input validation
