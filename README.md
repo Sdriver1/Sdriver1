@@ -21,12 +21,12 @@ module.exports = {
         },
         {
           name: `Languages`,
-          value: `- JavaScript (59.21%)
-                  - HTML       (16.59%)
-                  - TypeScript (8.76%)
-                  - CSS        (6.89%)
+          value: `- JavaScript (59.15%)
+                  - HTML       (16.61%)
+                  - TypeScript (8.77%)
+                  - CSS        (6.90%)
                   - Perl       (4.62%)
-                  - Java       (2.52%)
+                  - Java       (2.53%)
                   - Python     (1.29%)
                   - Rust       (0.04%)
                   - Nix        (0.04%)
@@ -38,7 +38,7 @@ module.exports = {
           value: `- Followers:    28
                   - Total Repos:  36
                   - Stars:        35
-                  - Commits:      1161`,
+                  - Commits:      1163`,
         },
         {
           name: `Bot Development`,
