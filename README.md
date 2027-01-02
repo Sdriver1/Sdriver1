@@ -35,8 +35,8 @@ module.exports = {
         },
         {
           name: `GitHub Stats`,
-          value: `- Followers:    0
-                  - Total Repos:  21
+          value: `- Followers:    28
+                  - Total Repos:  36
                   - Stars:        35
                   - Commits:      1163`,
         },
